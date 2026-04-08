@@ -1,25 +1,14 @@
-# CAPITULO 00 : Introducción y Manifiesto Ágil
+# CAPITULO 00: Introducción y Manifiesto Ágil
 
 ## Agilidad
-La gestión ágil surgió como antítesis de la gestión predictiva (planificación cerrada, presupuesto fijo, fechas fijas). 
-En entornos de constante cambio (empresas del conocimiento), la agilidad permite responder rápidamente.
+Gestión ágil vs gestión predictiva. La ágil responde rápido al cambio.
 
-## El Manifiesto Ágil (2001)
-17 profesionales del software crearon 4 valores fundamentales :
+## Manifiesto Ágil (2001)
+4 valores:
+1. Individuos > Procesos
+2. Software funcionando > Documentación
+3. Colaboración > Contrato
+4. Responder al cambio > Seguir un plan
 
-1. **Individuos e interacciones** > Procesos y herramientas2. **Software que funciona** > Documentación exhaustiva
-3. **Colaboración con el cliente** > Negociación contractual
-4. **Respuesta al cambio** > Seguimiento de un plan
-
-## Los 12 principios del Manifiesto Ágil
-1. Satisfacer al cliente mediante entregas tempranas y continuas
-2. Los cambios son bienvenidos (ventaja competitiva)
-3. Entregar software que funcione con frecuencia (semanas o meses)
-4. Negocio y desarrolladores trabajan juntos diariamente
-5. Construir proyectos en torno a individuos motivados
-6. Conversación cara a cara (comunicación más eficaz)
-7. El software que funciona es la medida principal del progreso8. Ritmo constante y sostenible indefinidamente
-9. Atención continua a la excelencia técnica
-10. Simplicidad : maximizar el trabajo no hecho
-11. Las mejores arquitecturas emergen de equipos autoorganizados
-12. Reflexión regular del equipo para ser más efectivo
+## 12 principios
+Entregas tempranas, cambios bienvenidos, equipos motivados, comunicación cara a cara, mejora continua.
