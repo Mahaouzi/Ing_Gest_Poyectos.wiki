@@ -14,7 +14,7 @@ La idea principal es que **cada empresa necesita un tipo de agilidad diferente**
 
 ---
 
-## ** Glosario **
+## Glosario 
 
 - **AgiLevel**: modelo para medir la agilidad de una empresa.  
 - **Gestión predictiva**: trabajo con plan fijo y poca adaptación.  
@@ -47,7 +47,7 @@ La idea principal es que **cada empresa necesita un tipo de agilidad diferente**
 
 ---
 
-## ** Preguntas de comprensión **
+## Preguntas de comprensión 
 
 **1. ¿Qué es AgiLevel?**  
 Una guía para medir la agilidad de una empresa.
@@ -66,7 +66,7 @@ Porque sin apoyo de la dirección, la agilidad no funciona.
 
 ---
 
-## ** Enlaces de interés**
+##  Enlaces de interés
 - https://scrummanager.com  
 - https://scaledagileframework.com  
 - https://less.works  
