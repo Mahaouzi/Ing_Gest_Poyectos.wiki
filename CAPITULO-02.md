@@ -6,7 +6,7 @@
 Es la evolución del Scrum clásico cuando **humanos + inteligencia artificial** trabajan juntos.  
 Scrum no cambia en su esencia, pero **la forma de aplicarlo sí**, porque la IA acelera el trabajo y permite crear más rápido.
 
-> “Scrum en equipos con IA no es un framework nuevo… cambia cómo se implementa.”
+
 
 ---
 
