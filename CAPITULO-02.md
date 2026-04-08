@@ -1,6 +1,6 @@
 
 
-#  **CAPÍTULO 01 : Scrum en equipos con IA (Resumen sencillo)**
+#  **CAPÍTULO 01 : Scrum en equipos con IA **
 
 ## **1. ¿Qué es Scrum con IA?**
 Es la evolución del Scrum clásico cuando **humanos + inteligencia artificial** trabajan juntos.  
