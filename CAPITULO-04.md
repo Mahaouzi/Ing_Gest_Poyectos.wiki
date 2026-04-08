@@ -1,3 +1,4 @@
+Resumen de contenidos
 
 AgiLevel es una guía que sirve para **medir la agilidad de una empresa** y ver qué necesita mejorar. No es un framework, sino una herramienta para analizar cómo trabaja la organización, cómo es su cultura y si la dirección realmente apoya la agilidad.
 
@@ -13,7 +14,7 @@ La idea principal es que **cada empresa necesita un tipo de agilidad diferente**
 
 ---
 
-## **📌 Glosario **
+## ** Glosario **
 
 - **AgiLevel**: modelo para medir la agilidad de una empresa.  
 - **Gestión predictiva**: trabajo con plan fijo y poca adaptación.  
