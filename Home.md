@@ -7,9 +7,10 @@ Somos el **equipo de trabajo <identificador de grupo de teoría>** de la **Unive
 
 | Nombre | Usuario de GitHub |
 |--------|-------------------|
-| <Douha Zaazoui> | @<douha123> |
-| <Julia Cano> | @<jcm1043> |
-| <Maryam El haouzi> | @<mahaouzi> |
+| Douha Zaoui | @douha123 |
+| Julia Cano | @jcm1043 |
+| Maryam Haouzi | @mahaouzi |
+
 ---
 
 ## 🎯 Objetivo de la Wiki
