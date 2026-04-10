@@ -1,7 +1,7 @@
 # Home
 ## 👥 Sobre el equipo
 
-Somos el **equipo de trabajo <identificador de grupo de teoría>** de la **Universidad de Burgos** del **Grado de Ingeniería de la Salud**.
+Somos alumnas de la **Universidad de Burgos** del **Grado de Ingeniería de la Salud** y esta es nuestra Wiki con Github.
 
 ### Participantes
 
