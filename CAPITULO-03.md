@@ -52,7 +52,6 @@ Las prácticas de Scrum no funcionan sin unos **principios y valores** alineados
 
 ![Diagrama principios y valores Scrum](./diagrama-capitulo3.png)
 
-*Imagen subida al repositorio. Puedes generarla con draw.io o UMLet.*
 
 ## Descripción del diagrama
 
