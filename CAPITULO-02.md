@@ -45,7 +45,6 @@ Se mide el **trabajo pendiente** (no el realizado) usando **unidades relativas**
 
 ![Diagrama del ciclo Scrum](./diagrama-capitulo2.png)
 
-*Imagen subida al repositorio. Puedes generarla con draw.io o UMLet.*
 
 ## Descripción del diagrama
 
