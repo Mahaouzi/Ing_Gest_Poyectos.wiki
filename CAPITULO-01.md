@@ -50,7 +50,6 @@ También establecieron **12 principios** (entre ellos: entregas frecuentes, bien
 
 ![Diagrama comparativo gestión predictiva vs ágil](./diagrama-capitulo1.png)
 
-*Imagen subida al repositorio. Puedes generarla con draw.io o UMLet.*
 
 ## Descripción del diagrama
 
